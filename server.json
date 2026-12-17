@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.monica-1988/wizmade",
+  "title": "Wizmade AI Image & Video Generation",
+  "description": "Remote MCP server for AI image and video generation. Discover supported models, estimate credit costs, and run approval-based creative workflows through Codex or Claude Code.",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://wizmade.si/api/mcp"
+    }
+  ]
+}
